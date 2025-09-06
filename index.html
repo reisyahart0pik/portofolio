@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <h1 class="nav_head">welcome to my projek</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projek">projek</a></li>
+            <li><a href="#skill">skill</a></li>
+            <li><a href="#contact">Contact</a></li> 
+        </ul>
+        <a href="#contact"><button class="Contact_btn">contact me</button></a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+  <i class="fas fa-bars"></i>
+</div>
+
+    <section class="home" id="home">
+        <div class="home_text">
+            <h1>Hi, I'm Reisya</h1>
+            <p>I'm a Frontend Developer</p>
+            <a href="#porto"><button class="btn">See My Work</button></a>
+        </div>
+    </section>
+    
+    <section id="about">
+        <div class="about_name">
+            <div class="about_poto">
+                <img src="./gg.jpeg" alt="" width="400px" height="430px">
+            </div>
+            <div class="about_section">
+                <h1>about me</h1>
+                <h2>web developer</h2>
+                <p>Halo perkenalkan saya Reisya Adawiyah Hartopik.Saya seorang pelajar dengan jurusan RPL di SMK Plus Pelita Nusantara 
+                  yang tertarik di dunia programming dan web development.Saya senang membuat aplikasi dan website, belajar database
+                   serta terus mengasah kemampuan di bidang teknologi. Tujuan saya adalah menjadi Software Developer yang kreatif dan bermanfaat.</p>
+            </div>
+            <button class="about_btn">read more</button>
+        </div>
+    </section>
+
+    <section id="projek">
+        <h1 class="projek-r">my projek</h1>
+        <div class="card">
+            <div class="card_l">
+                <i class="vs"></i>
+                <h2>formulir</h2>
+                <p>ini adalah salah satu projek saya berupa formulir yang didalamnya berisi tentang sebuah web input barang</p>
+                <link rel="stylesheet" href="formulir/index.html">
+                <a href="formulir/index.html">look more</a>
+            </div>
+            <div class="card_l">
+                <i class="vs"></i>
+                <h2>web ulang tahun</h2>
+                <p>ini adalah salah satu projek saya berupa web untuk merayakan ulang tahun lewt kata kata yang bergilir setiap menitnya</p>
+               <link rel="stylesheet" href="ultah/index.html">
+                <a href="ultah/index.html">look more</a>
+        </div>
+         <div class="card_l">
+                <i class="vs"></i>
+                <h2>jam</h2>
+                <p>ini adalah projek saya yang membikin sebuah jam yang dapat berputar setiap waktu,jam ini bisa kita gunakan untuk melihat waktu</p>
+                <link rel="stylesheet" href="jam/jam.html">
+                <a href="jam/jam.html">look more</a>
+            </div>
+    </section>
+
+    <div class="skill-section">
+  <h2>Skill</h2>
+
+  <div class="skill">
+    <span>HTML</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 80%;">80%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>CSS</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 65%;">65%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>php</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 20%;">20%</div>
+    </div>
+  </div>
+
+   <div class="skill">
+    <span>laravel</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 30%;">30%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>figma</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 70%;">70%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>canva</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 80%;">80%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>Python</span>
+    <div class="progress-bar-container">
+      <div class="progress-bar" style="width: 40%;">40%</div>
+    </div>
+  </div>
+</div>
+
+<section id="contact" aria-label="Contact section">
+  <div class="contact-container">
+    <h2>📪 Contact Me</h2>
+<form action="https://formsubmit.co/adawiyahreisya08@gmail.com" method="POST">
+        <input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="box">
+
+      <label for="name">Nama Lengkap</label>
+      <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+      <div class="error" id="name-error"></div>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Email Anda" required>
+      <div class="error" id="email-error"></div>
+
+      <label for="message">Pesan</label>
+      <textarea id="message" name="message" placeholder="Tulis Pesan Anda..." aria-label="Pesan Anda" required></textarea>
+      <div class="error" id="message-error"></div>
+
+      <button type="submit" aria-label="Kirim pesan">Kirim Pesan</button>
+      <p class="success-msg" id="success-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<div class="sosmed-links">
+  <a href="https://wa.me/6281234567890" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp icon"></i>
+  </a>
+  <a href="https://instagram.com/usernamekamu" target="_blank" aria-label="Instagram">
+    <i class="fab fa-instagram icon"></i>
+  </a>
+   <a href="https://youtube.com/@adawiyah.reisya?si=frN6uF9qP5Oda-UT" target="_blank" aria-label="youtube">
+    <i class="fab fa-youtube icon"></i>
+  </a>
+</div>
+
+
+
+
+    <div class="footer">
+        <p>reisya adawiyah hartopikkk</p>
+        <p>© 2023 Reisya. All rights reserved.</p>
+        </div>
+        <script>
+function toggleMenu() {
+  const nav = document.querySelector('nav ul');
+  nav.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>

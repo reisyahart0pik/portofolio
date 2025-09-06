@@ -1,0 +1,414 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+body{
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center ;
+width: 100%;
+height: 100vh;
+background-color: #222222;
+}
+nav{
+background-color: black;
+display: flex;
+align-items: center;
+justify-content: space-around;
+top: 0;
+width: 100%;
+color: white;
+font-size: large;
+overflow: hidden;
+padding: 10px;
+position: fixed;
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.hamburger{
+    font-size: 28px;
+    cursor: pointer;
+    display: none;
+    z-index: 2001;
+}
+li{ 
+display: flex; 
+float: inline-start; 
+overflow: hidden; 
+} 
+li a{ 
+  color: white; 
+  padding: 15px; 
+  display: block; 
+  overflow: hidden; 
+} 
+li a:hover{ 
+  color: #2cdae3; 
+} 
+.Contact_btn{ 
+  padding: 10px 30px; 
+  color: black; 
+  background-color: #06c7d0; 
+  border-radius: 30px; 
+  font-size: large; 
+  cursor: pointer; 
+  transition: .5s ease; 
+} 
+.Contact_btn:hover{ 
+  color: white; 
+  background: transparent; 
+  border: 2px solid #06c7d0; 
+} 
+.home_text{
+    padding: 300px 300px;
+    color: white;
+    text-align: center;
+}
+.home_text h1{
+    font-size: 50px;
+   
+}
+.home_text h2{
+    margin-top: 15px;
+    font-size: 40px;
+}
+.home_text p{
+    margin-top: 25px;
+
+}
+.home_text .btn{
+    padding: 15px 25px;
+    font-size: 20px;
+    background-color: #06c7d0;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px #06c7d0 ;
+    cursor: pointer;
+    border: none;
+}
+.about_name{
+    display: flex;
+    justify-content: space-around;
+    margin: 100px 150px;
+    padding-top: 80px;
+    color: white;
+}
+
+.about_section{
+    margin: 50px;
+}
+.about_section h1{
+    font-size: 40px;
+}
+.about_section h2{
+    margin-top: 10px;
+}
+.about_section p{
+    margin-top: 10px;
+}
+.about_btn{
+    padding: 10px 30px;
+    color: black;
+    background-color: #06c7d0;
+    border-radius: 30px;
+    font-size: large;
+    cursor: pointer;
+    transition: .5s ease;
+}
+h1.projek-r{
+        margin-top: 150px;
+        color: white;
+        font-size: 40px;
+        padding-top: 80px;
+        text-align: center;
+    }
+    h1.projek-r{
+       color: #06c7d0;
+    }
+div.card{
+        display: flex;
+        justify-content: space-around;
+        gap: 20px;
+        text-align: justify;
+        margin: 50px;
+        color: white; 
+    }
+    .card_l{
+        background-color: rgb(46,46,46);
+        padding: 30px;
+        border-radius: 10px;
+        transition: .5s ease;
+    }
+
+    .card_l:hover{
+        border: 2px solid #06c7d0;
+        background-color: #036d72;
+        transform: translateY(-20px);
+    }
+    .card_l i{
+        font-size: 40px;
+        color: #06c7d0;
+    }
+    .card_l h2{
+        margin-top: 10px;
+        font-size: 30px;
+    }
+    .card_l p{
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .card_l a{
+        font-size: large;
+        color: #06c7d0;
+    }
+    .skill{
+        margin: 50px;
+        color: white;
+        text-align: center;
+    }
+    .skill-section {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgb(46,46,46);
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.skill-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill span {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.progress-bar-container {
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  height: 18px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #06c7d0;
+  text-align: right;
+  padding-right: 8px;
+  line-height: 18px;
+  color: white;
+  font-size: 12px;
+  border-radius: 20px 0 0 20px;
+} 
+/* Bagian kontak */
+#contact {
+  padding: 60px 20px;
+  background-color: #121212;
+  color: #fff;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: rgb(46, 46, 46); /* 🔄 SUDAH DIGANTI */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+
+/* Form style */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea {
+  background-color: white;
+  color: #eee;
+  padding: 0.7rem;
+  border: 1.5px solid #444;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  border-color: #008b8b;
+  box-shadow: 0 0 5px #008b8b;
+  outline: none;
+}
+
+button {
+  background: #008b8b;
+  color: white;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:  0.3s ease;
+}
+
+button:hover {
+  background: #4b78d8;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+}
+
+.success-msg {
+  color: #3ddc91;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+.sosmed-links {
+  display: flex;
+  justify-content: center; /* Posisikan ke tengah */
+  align-items: center;
+  gap: 40px;               /* Jarak antar ikon */
+  margin: 50px 0;
+}
+
+.sosmed-links .icon {
+  font-size: 48px;          /* Ukuran ikon besar */
+  color: #06c7d0;           /* Warna biru cerah */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.sosmed-links .icon:hover {
+  transform: scale(1.2);
+  color: white;
+}
+
+
+
+.footer{
+        background-color: black;
+        color: rgb(211, 211, 211);
+        padding: 25px ;
+        font-size: 20px;
+        text-align: center;
+}
+
+*::selection{
+  background-color: #03838a;  
+}
+/* === Responsive Styles === */
+@media screen and (max-width: 1024px) {
+  .about_name {
+    flex-direction: column;
+    margin: 50px 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home_text {
+    padding: 150px 40px;
+  }
+
+  .card {
+    flex-direction: column;
+    margin: 30px 20px;
+    gap: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 15px 20px;
+  }
+
+  .Contact_btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+    color: white;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    background-color: #000;
+    margin-top: 10px;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  nav ul li {
+    float: none;
+    width: 100%;
+  }
+
+  .skill-section {
+    padding: 15px;
+    margin: 20px;
+  }
+
+  .contact-container {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .about_poto img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .home_text h1 {
+    font-size: 32px;
+  }
+
+  .home_text h2 {
+    font-size: 24px;
+  }
+
+  .home_text {
+    padding: 120px 20px;
+  }
+
+  .btn {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .footer {
+    font-size: 16px;
+  }
+
+  .sosmed-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .sosmed-links a {
+    font-size: 24px;
+  }
+}

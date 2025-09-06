@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ucapan Ulang Tahun dengan Dekorasi</title>
+  <style>
+    /* Reset dasar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    /* Style untuk body */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      font-family: 'Arial', sans-serif;
+      overflow: hidden;
+    }
+    /* Container slider dengan dekorasi glowing */
+    .slider {
+      position: relative;
+      width: 80%;
+      max-width: 600px;
+      height: 300px;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      background: rgba(255, 255, 255, 0.8);
+    }
+    /* Efek glowing di sekeliling slider */
+    .slider::after {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      right: -10px;
+      bottom: -10px;
+      border-radius: 20px;
+      background: radial-gradient(circle, rgba(255,255,255,0.3), transparent);
+      z-index: -1;
+      animation: pulse 4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0% { opacity: 0.5; }
+      50% { opacity: 1; }
+      100% { opacity: 0.5; }
+    }
+    /* Setiap slide (kotak pesan) */
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 100%;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 15px;
+      animation: slideInOut 12s infinite ease-in-out;
+    }
+    /* Mengatur delay tiap slide agar muncul bergiliran */
+    .slide:nth-child(6) { animation-delay: 0s; }
+    .slide:nth-child(7) { animation-delay: 3s; }
+    .slide:nth-child(8) { animation-delay: 6s; }
+    .slide:nth-child(9) { animation-delay: 9s; }
+    @keyframes slideInOut {
+      0%   { left: 100%; opacity: 0; }
+      15%  { left: 0; opacity: 1; }
+      35%  { left: 0; opacity: 1; }
+      50%  { left: -100%; opacity: 0; }
+      100% { left: -100%; opacity: 0; }
+    }
+    /* Styling teks pada slide */
+    h1 {
+      color: #ff6f61;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #333;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    /* Dekorasi confetti yang melayang */
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: fall 5s linear infinite;
+      z-index: 0;
+    }
+    /* Variasi warna dan posisi confetti */
+    .confetti:nth-child(1) { background: #ff6f61; left: 10%; animation-delay: 0s; }
+    .confetti:nth-child(2) { background: #ff9a9e; left: 30%; animation-delay: 1s; }
+    .confetti:nth-child(3) { background: #fad0c4; left: 50%; animation-delay: 2s; }
+    .confetti:nth-child(4) { background: #a8edea; left: 70%; animation-delay: 3s; }
+    .confetti:nth-child(5) { background: #fed6e3; left: 90%; animation-delay: 4s; }
+    @keyframes fall {
+      0% { top: -20px; opacity: 1; transform: rotate(0deg); }
+      100% { top: 100%; opacity: 0; transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="slider">
+    <!-- Elemen confetti sebagai dekorasi -->
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    
+    <!-- Slide ucapan (perhatikan urutan: elemen confetti berada di depan slide, sehingga slide menggunakan urutan setelahnya) -->
+    <div class="slide">
+      <h1>Selamat Ulang Tahun!</h1>
+      <p>Semoga hari istimewa ini membawa kebahagiaan, cinta, dan tawa yang tak terhingga.</p>
+    </div>
+    <div class="slide">
+      <h1>Rayakan Hari Ini!</h1>
+      <p>Biarkan setiap momen diisi dengan keajaiban dan semangat baru, menorehkan cerita indah dalam hidupmu.</p>
+    </div>
+    <div class="slide">
+      <h1>Impian dan Harapan</h1>
+      <p>Setiap impian adalah bintang yang bersinar. Semoga kamu selalu diberkati untuk mewujudkannya.</p>
+    </div>
+    <div class="slide">
+      <h1>Terus Bersinar</h1>
+      <p>Di hari spesial ini, tetaplah menjadi sumber inspirasi dan kebahagiaan bagi semua orang di sekitarmu.</p>
+    </div>
+  </div>
+</body>
+</html>
